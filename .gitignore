@@ -6,7 +6,6 @@ target/
 # Eclipse workspace
 .metadata/
 .recommenders/
-.settings/
 # Log file
 *.log
 
