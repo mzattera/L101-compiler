@@ -35,7 +35,9 @@ When the program starts, it asks you to choose a workspace; this is a folder whe
 
 ![Eclipse Workspace Selection](img/Workspace.PNG)
 
-First time you open a workspace, you must create a new project; choose a Java project. Name your project, you can leave other settings untouched. Answer "Yes" when asked to switch to the Java perspective.
+First time you open a workspace, you must create a new project; choose a Java project. Name your project, you can leave other settings untouched and click "Finish".
+
+Answer "Yes" when asked to switch to the Java perspective.
 
 ![Create Project](img/CreateProject.PNG)
 
