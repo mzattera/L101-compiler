@@ -15,7 +15,7 @@ https://github.com/mzattera/L101-compiler
       </text>
    </aboutInfo>
 
-   <configIni>
+   <configIni use="">
    </configIni>
 
    <launcherArgs>
@@ -40,6 +40,9 @@ https://github.com/mzattera/L101-compiler
    <vm>
    </vm>
 
+   <license>
+        <url>https://github.com/mzattera/L101-compiler?tab=Apache-2.0-1-ov-file</url>
+   </license>
 
    <plugins>
       <plugin id="bcpg"/>

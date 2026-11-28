@@ -25,13 +25,33 @@ In addition, the [examples](https://github.com/mzattera/L101-compiler/tree/maste
 
 ## Installation
 
-Unfortunately, currently you can only launch the project from within Eclipse (if anybody manages to export it as an Eclipse Product, please let me know).
+To use the program you need to have (Java 21 JRE)[https://www.java.com] or later installed on your machine,
 
-You need Xtext 24.0 Eclipse plugin and Java 21 installed to run the project.
+Download the `.zip` file with latest version of the program from (releases)[https://github.com/mzattera/L101-compiler/releases].
 
-The ``eclipse`` folder is an Eclipse workbench with the entire project. Launch the application as an "Eclipse Application", create a Java project in the application workbench (you will be prompted to turn it into an Xtext project, say yes) and create a ``.l101`` file; it will be automatically compiled when you save it or when you clean the project (this is also a good way to recompile all examples).
+Unzip it and double click the `L101.exe` file in the un-zipped folder.
 
-The ``runtime-workbench`` folder contains an example workbench with many examples.
+When the program starts, it asks you to choose a workspace; this is a folder where all of your files with P101 programs will be stored; you can have any number of workspaces and switch between them as you like.
+
+![Eclipse Workspace Selection](img/Workspace.PNG)
+
+First time you open a workspace, you must create a new project; choose a Java project. Name your project, you can leave other settings untouched. Answer "Yes" when asked to switch to the Java perspective.
+
+![Create Project](img/CreateProject.PNG)
+
+![Choose Java Project](img/JavaProject.PNG)
+
+Open your project folder and right click on the `src` folder to create a new file; choose a name with `.l101` extension.
+
+![Create new file](img/NewFile.PNG)
+
+You will be asked to turn your project into a Xtext project; tick the "Rememebr my decision" box and click "Yes".
+
+![Switch to Xtext project](img/Xtext.PNG)
+
+You cna now edit your `.l101` source in the editor. Every time you save it, it will be automatically compiled and its compiled versions stored under `src-gen` folder.
+
+![Editing and compiling](img/Compiled.PNG)
 
 
 ## Output
@@ -510,3 +530,13 @@ A/↑
 D/↑
 x
 ```
+
+
+
+## Development
+
+The ``eclipse`` folder is an Eclipse workbench with the entire project. Launch the application as an "Eclipse Application", create a Java project in the application workbench (you will be prompted to turn it into an Xtext project, say yes) and create a ``.l101`` file; it will be automatically compiled when you save it or when you clean the project (this is also a good way to recompile all examples).
+
+You need Xtext 24.0 Eclipse plugin and Java 21 installed to run the project.
+
+The ``runtime-workbench`` folder contains an example workbench with many examples.
