@@ -1,5 +1,5 @@
 /**
- * This is altitude re-make of the classic Lunar Landing Game by Jim Storer
+ * This is a re-make of the classic Lunar Landing Game by Jim Storer
  * 
  * 		https://www.cs.brandeis.edu/~storer/LunarLander/LunarLander.html
  * 
@@ -12,7 +12,7 @@
  * Compared to the original, the code has to be simplified to fit in memory:
  *   Variable S is not used, and all calculations are done assuming S=10 (simulation time tick = 10 s)
  *   When entering burn rate it must be multiplied by 10 (K*S)
- *   Checks are only done to assure no more fuel than that available is entered.
+ *   Checks are only done to assure no more fuel than what is available is entered.
  *   No detailed speed and velocity recalculations are done when the lander touches ground or when it goes up and down (routines 7.0 and 8.0 in FOCAL).
  *   Speed and altitude are only an approximation of the original FOCAL formulas.
  * 
@@ -24,15 +24,15 @@
  * 
  * P101 will print Altitude, Speed (>0 if going down) and remaining fuel.
  * 
- * Enter altitude number 80-2000 indicating how much fuel to burn during the next 10 seconds
+ * Enter a number 80-2000 indicating how much fuel to burn during the next 10 seconds
  * (this is 10 times the burn rate you need to enter in the original FOCAL code).
  * The more fuel you burn the more the lander is pushed up in the sky.
  * 
  * P101 calculates new speed ad altitude and asks again for the amount of fuel to burn until:
  * 
- * 	altitude) you run out of fuel; in this case simulation continues in 10 seconds steps without the need for you to enter anything.
- *  b) the lander touches the ground (altitude < 0); the gme stops at this point.
- *     If last speed that was printed is < 22, you have successfully landed :) (in any other case you are unfortunately dead).
+ * 	a) you run out of fuel; in this case simulation continues in 10 seconds steps without the need for you to enter anything.
+ *  b) the lander touches the ground (altitude < 0); the game stops at this point.
+ *     If last speed that was printed is < 22, you have successfully landed :-) otherwise you are unfortunately dead.
  * 
  * Press "V" key to restart the game. 
  */
