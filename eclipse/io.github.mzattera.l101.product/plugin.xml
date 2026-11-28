@@ -15,6 +15,14 @@
          name="windowImages"
          value="L101_16x16.png,L101_32x32.png,L101_48x48.png,L101_64x64.png,L101_128x128.png,L101_256x256.png">
    </property>
+   <property
+         name="startupProgressRect"
+         value="230,463,248,15">
+   </property>
+   <property
+         name="preferenceCustomization"
+         value="plugin_customization.ini">
+   </property>
 		</product>
 	</extension>
 </plugin>
