@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: L101 IDE Product
+Bundle-SymbolicName: io.github.mzattera.l101.product;singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Require-Bundle: io.github.mzattera.l101.ui,
+ org.eclipse.ui.ide.application
+

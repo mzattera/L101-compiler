@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.0"?>
+<plugin>
+	<extension id="L101" point="org.eclipse.core.runtime.products">
+		<product application="org.eclipse.ui.ide.workbench" name="L101 Compiler IDE">
+			<property name="appName" value="L101 Compiler IDE"/>
+			<property
+         name="aboutText"
+         value="L101 Compiler IDE for the Olivetti Programma 101&#x0A;&#x0A;Copyright 2025 Massimiliano &quot;Maxi&quot; Zattera&#x0A;Distributed under Apache License&#x0A;&#x0A;https://github.com/mzattera/L101-compiler"/>
+   <property
+         name="aboutImage"
+         value="L101_detailed_250x250.png">
+   </property>
+   <property
+         name="windowImages"
+         value="L101_16x16.png,L101_32x32.png,L101_48x48.png,L101_64x64.png,L101_128x128.png,L101_256x256.png">
+   </property>
+		</product>
+	</extension>
+</plugin>
