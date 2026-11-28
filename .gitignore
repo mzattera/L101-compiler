@@ -1,6 +1,12 @@
-# Compiled class file
+# Eclipse build output - all projects
+bin/
+target/
 *.class
 
+# Eclipse workspace
+.metadata/
+.recommenders/
+.settings/
 # Log file
 *.log
 
