@@ -25,9 +25,9 @@ In addition, the [examples](https://github.com/mzattera/L101-compiler/tree/maste
 
 ## Installation
 
-To use the program you need to have (Java 21 JRE)[https://www.java.com] or later installed on your machine,
+To use the program you need to have [Java 21 JRE](https://www.java.com) or later installed on your machine,
 
-Download the `.zip` file with latest version of the program from (releases)[https://github.com/mzattera/L101-compiler/releases].
+Download the `.zip` file with latest version of the program from [releases](https://github.com/mzattera/L101-compiler/releases).
 
 Unzip it and double click the `L101.exe` file in the un-zipped folder.
 
@@ -45,22 +45,22 @@ Open your project folder and right click on the `src` folder to create a new fil
 
 ![Create new file](img/NewFile.PNG)
 
-You will be asked to turn your project into a Xtext project; tick the "Rememebr my decision" box and click "Yes".
+You will be asked to turn your project into a Xtext project; tick the "Remember my decision" box and click "Yes".
 
 ![Switch to Xtext project](img/Xtext.PNG)
 
-You cna now edit your `.l101` source in the editor. Every time you save it, it will be automatically compiled and its compiled versions stored under `src-gen` folder.
+You can now edit your `.l101` source in the editor. Every time you save it, it will be automatically compiled and its compiled versions stored under `src-gen` folder.
 
 ![Editing and compiling](img/Compiled.PNG)
 
 
 ## Output
 
-Currently, this application generates:
+Currently, this application generates (under `src-gen` folder):
 
   1. ``.P101`` files: these are UTF-8 files containing the listing of the compiled P101 program.
                 
-  2. ``.666``  files: these are files for the [P101Emul emulator](http://www.claudiolarini.altervista.org/emul2.htm).
+  2. ``.666``  files: these are card files for the [P101Emul emulator](http://www.claudiolarini.altervista.org/emul2.htm).
   
 	  **At the moment, this is the best emulator I found under Windows.** It can run from a command prompt by launching ``P101EMUL64.EXE`` (for 64 bit Windows).
 	  The emulator needs the card to be renamed as "P101CARD.nnn" where "nnn" is a 3-digit number 000-999 and put in the folder "SCHEDE".
