@@ -383,16 +383,18 @@ Like in many other languages, ``BREAK`` can be used to jump out of current loop 
 
 ## Tips and Tricks
 
-Because of P101 limitations, you need to write L101 code in the most efficient way, this means you need to be aware of some details about how L101 works "under the hood".
+Because of P101 limitations, you need to write L101 code in the most efficient way possible;
+this means you need to be aware of some details about how L101 works "under the hood".
 
 
 ### Constants and Variables
 
-Storing constants in code takes up a lot of code space, so typically P101 code requires user to manually enter them instead.
-Also, if you use a constant value over and over (e.g. in different formulas), it is better to have it stored in a variable, instead of writing it in code each time. 
+Storing constants in code takes up **a lot** of space (one instruction per digit), so typically P101 code requires user to manually enter them instead.
+In addition, if you use a constant value over and over (e.g. in different formulas), it is better to have it stored in a variable, instead of writing it in code each time.
+Finally, try to avoid using constant at all: for example, instead of multiplying weights by 1000 to get them in grams, print them in kilograms.
 
 P101 registers F, E, and D (in this order) are also used to store code if they are not used for variables; when split, right part of each register is used for code earlier then left part.
-Therefore, it is advised you allocate variables in B and C first, then allocate "left" part of F followed by its "right" part, and so on for E and D.
+Therefore, it is advised you allocate variables in B and C first, then allocate "left" part of D followed by its "right" part, and so on for E and F.
 
 Finally, keep in mind operations and checks for true/false conditions all use the A register. You should therefore try to keep intermediate results in the A register as much as you can.
 
@@ -405,11 +407,11 @@ SHORT x IN B/;
 
 start ON V:
 
-	3 ->x;			// x = 3	
+	3 ->x;         // x = 3	
 	DO		
 		PRINT x;
-		x<->x-1;	// x = x-1
-	WHILE =x END	// if x > 0 loop
+		x<->x-1;   // x = x-1
+	WHILE =x END   // if x > 0 loop
 ```	
 
 is much better written as:
@@ -419,10 +421,10 @@ is much better written as:
 
 start ON V:
 
-	=3;				// A = 3	
+	=3;             // A = 3	
 	DO		
 		PRINT A;
-	WHILE -= 1 END	// A = A-1, then if A > 0 loop
+	WHILE -= 1 END  // A = A-1, then if A > 0 loop
 ```	
  
 ### Expressions
@@ -435,7 +437,7 @@ D/↓
 ↓
 ```
 
-this is better written as `/=A;` (A = A/A) which compiles as a single P101 instruction.
+is better written as `/=A;` (A = A/A) which compiles as a single P101 instruction.
 
 ```
 A÷
@@ -479,17 +481,17 @@ Below an example of how two statements are compiled:
 ```
 IF =x THEN PRINT A; END
 
-	D↓
-	/V	   if D>0 goto A/V 	-> Notice nothing is printed if D=0
-	CV     else goto BV
+	D↓    A=x
+	/V    if A>0 goto A/V -> Notice nothing is printed if x=0
+	CV    else goto BV (unconditional)
 	A/V
-	A◇     print A
+	A◇    print A
 	BV
 
 IF =x ELSE PRINT A; END
 
-	D↓
-	/V     if D>0 goto A/V 	-> Notice prints 0 if D=0
+	D↓     A=x
+	/V     if A>0 goto A/V -> Notice prints 0 if x=0
 	A◇     print A
 	A/V
 ```	
@@ -537,7 +539,7 @@ x
 
 ## Development
 
-The ``eclipse`` folder is an Eclipse workbench with the entire project. Launch the application as an "Eclipse Application", create a Java project in the application workbench (you will be prompted to turn it into an Xtext project, say yes) and create a ``.l101`` file; it will be automatically compiled when you save it or when you clean the project (this is also a good way to recompile all examples).
+The ``eclipse`` folder is an Eclipse workbench with the entire Xtext project.
 
 You need Xtext 2.44 Eclipse plugin and Java 21 installed to run the project.
 
