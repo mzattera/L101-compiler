@@ -500,7 +500,7 @@ IF =x ELSE PRINT A; END
 
 L101 compiler performs some optimizations automatically.
 
-When storing 0 in a variable, `*` P101 clear instruction is used.
+When storing 0 in a variable, `*` P101 clear instruction is used instead of loading actual `0` constant, saving some instructions.
 
 L101 code ``=0``  is automatically optimized as P101 code:
 
