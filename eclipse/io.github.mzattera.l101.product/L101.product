@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?pde version="3.5"?>
 
-<product name="L101 Compiler IDE" uid="io.github.mzattera.l101.product.L101" id="io.github.mzattera.l101.product.L101" application="org.eclipse.ui.ide.workbench" version="1.0.1" type="bundles" includeLaunchers="true" includeJRE="true" autoIncludeRequirements="false">
+<product name="L101 Compiler IDE" uid="io.github.mzattera.l101.product.L101" id="io.github.mzattera.l101.product.L101" application="org.eclipse.ui.ide.workbench" version="1.1.0" type="bundles" includeLaunchers="true" includeJRE="true" autoIncludeRequirements="false">
 
    <aboutInfo>
       <image path="/io.github.mzattera.l101.product/L101_detailed_250x250.png"/>
       <text>
          L101 Compiler IDE for the Olivetti Programma 101
+v.1.1.0
 
-Copyright 2025 Massimiliano &quot;Maxi&quot; Zattera
+Copyright Massimiliano &quot;Maxi&quot; Zattera
 Distributed under Apache License
 
 https://github.com/mzattera/L101-compiler
@@ -35,6 +36,7 @@ https://github.com/mzattera/L101-compiler
             winExtraLargeHigh="/io.github.mzattera.l101.product/L101_256x256.bmp"/>
       </win>
    </launcher>
+
 
    <vm>
    </vm>

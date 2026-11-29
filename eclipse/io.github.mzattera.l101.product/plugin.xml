@@ -6,7 +6,7 @@
 			<property name="appName" value="L101 Compiler IDE"/>
 			<property
          name="aboutText"
-         value="L101 Compiler IDE for the Olivetti Programma 101&#x0A;&#x0A;Copyright 2025 Massimiliano &quot;Maxi&quot; Zattera&#x0A;Distributed under Apache License&#x0A;&#x0A;https://github.com/mzattera/L101-compiler"/>
+         value="L101 Compiler IDE for the Olivetti Programma 101&#x0A;v.1.1.0&#x0A;&#x0A;Copyright Massimiliano &quot;Maxi&quot; Zattera&#x0A;Distributed under Apache License&#x0A;&#x0A;https://github.com/mzattera/L101-compiler"/>
    <property
          name="aboutImage"
          value="L101_detailed_250x250.png">

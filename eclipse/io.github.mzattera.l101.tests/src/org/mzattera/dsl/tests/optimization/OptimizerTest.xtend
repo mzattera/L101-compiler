@@ -93,24 +93,22 @@ class OptimizerTest {
 		'''.assertCompilesTo(
 		'''
 			AV
-			A/«L101Generator.UP»
-			D/«L101Generator.MINUS»
-			B«L101Generator.UP»
-			A/«L101Generator.UP»
-			D/«L101Generator.DIV»
-			F/«L101Generator.UP»
-			A/«L101Generator.UP»
-			D/S
-			C/«L101Generator.UP»
-			A«L101Generator.MINUS»
-			B«L101Generator.MINUS»
-			B«L101Generator.UP_DOWN»
-			A«L101Generator.MINUS»
-			F/«L101Generator.MINUS»
-			F/«L101Generator.UP_DOWN»
-			A«L101Generator.MINUS»
-			C/«L101Generator.MINUS»
-			C/«L101Generator.UP_DOWN»
+			A/↑
+			D/-
+			B↑
+			A/↑
+			D/÷
+			F/↑
+			C/*
+			A-
+			B-
+			B↕
+			A-
+			F/-
+			F/↕
+			A-
+			C/-
+			C/↕
 		''')
 	}
 	

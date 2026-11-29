@@ -328,16 +328,28 @@ public class L101Generator extends AbstractGenerator {
   }
 
   protected CharSequence _compile(final StoreStatement stmt) {
-    StringConcatenation _builder = new StringConcatenation();
-    CharSequence _loadM = this.loadM(stmt.getParam());
-    _builder.append(_loadM);
-    _builder.newLineIfNotEmpty();
-    Expression _store = stmt.getStore();
-    String _register = Extensions.toRegister(((VariableAccess) _store));
-    _builder.append(_register);
-    _builder.append(L101Generator.UP);
-    _builder.newLineIfNotEmpty();
-    return _builder;
+    CharSequence _xifexpression = null;
+    if (((stmt.getParam() instanceof Constant) && ((Double.valueOf(((Constant) stmt.getParam()).getValue())).doubleValue() == 0d))) {
+      StringConcatenation _builder = new StringConcatenation();
+      Expression _store = stmt.getStore();
+      String _register = Extensions.toRegister(((VariableAccess) _store));
+      _builder.append(_register);
+      _builder.append(L101Generator.STAR);
+      _builder.newLineIfNotEmpty();
+      _xifexpression = _builder;
+    } else {
+      StringConcatenation _builder_1 = new StringConcatenation();
+      CharSequence _loadM = this.loadM(stmt.getParam());
+      _builder_1.append(_loadM);
+      _builder_1.newLineIfNotEmpty();
+      Expression _store_1 = stmt.getStore();
+      String _register_1 = Extensions.toRegister(((VariableAccess) _store_1));
+      _builder_1.append(_register_1);
+      _builder_1.append(L101Generator.UP);
+      _builder_1.newLineIfNotEmpty();
+      _xifexpression = _builder_1;
+    }
+    return _xifexpression;
   }
 
   protected CharSequence _compile(final PrintStatement stmt) {
