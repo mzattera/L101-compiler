@@ -184,7 +184,7 @@ temp = a*b
 result = b*c + temp
 ```
 
-The compiler leaves the developer the decision about what is the most efficient way of reorganizing expressions.
+The compiler leaves to the developer the decision about what is the most efficient way of reorganizing expressions.
 
 ### Program statements
 
