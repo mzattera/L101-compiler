@@ -374,7 +374,7 @@ SHORT i IN B/;
 start ON V:
 	FOR 1->i; =i-5; i<->i+1 DO // i=1, if i-5<=0 (-> i<=5) do the loop...  
 		=SQ(i);
-		PRINT A;				// print x squared, i<->i+1 is executed before END
+		PRINT A;               // print x squared, i<->i+1 is executed before END
 	END 
 ```	
 
