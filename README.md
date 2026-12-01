@@ -25,7 +25,7 @@ In addition, the [examples](https://github.com/mzattera/L101-compiler/tree/maste
 
 ## Installation
 
-To use the program you need to have [Java 21 JRE](https://www.java.com) or later installed on your machine,
+L101 compiler is available as a stand-alone IDE running under Windows; to use it you need to have [Java 21 JRE](https://www.java.com) or later installed on your machine. Alternatively, this can be run from within Eclipse (see below).
 
 Download the `.zip` file with latest version of the program from [releases](https://github.com/mzattera/L101-compiler/releases).
 
@@ -394,7 +394,7 @@ In addition, if you use a constant value over and over (e.g. in different formul
 Finally, try to avoid using constant at all: for example, instead of multiplying weights by 1000 to get them in grams, print them in kilograms.
 
 P101 registers F, E, and D (in this order) are also used to store code if they are not used for variables; when split, right part of each register is used for code earlier then left part.
-Therefore, it is advised you allocate variables in B and C first, then allocate "left" part of D followed by its "right" part, and so on for E and F.
+Therefore, it is advised you allocate variables in B and C first, then allocate "left" part of D (`D/`) followed by its "right" part (e.g. `SHORT x IN D;`), and so on for E and F.
 
 Finally, keep in mind operations and checks for true/false conditions all use the A register. You should therefore try to keep intermediate results in the A register as much as you can.
 
